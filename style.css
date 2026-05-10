@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./backround.jpg");
+  background-repeat: no-repeat;
+
+  background-size: cover;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.product-card {
+  background-color: rgba(127, 14, 14, 0.7);
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  padding: 3rem;
+  width: 900px;
+  /* max-width: 900px; */
+  border-radius: 40px;
+  box-shadow: 0 0 50px rgb(44, 2, 2);
+  border: 2px solid rgb(101, 12, 12);
+  backdrop-filter: blur(5px);
+}
+.product-img {
+  max-width: 300px;
+  animation: rotate 3s ease-in-out infinite alternate;
+}
+.product-img > img {
+  width: 100%;
+}
+.product-img:hover {
+  animation-play-state: paused;
+}
+.product-heading {
+  text-align: center;
+}
+.heading {
+  font-size: 2.8rem;
+  color: rgb(46, 5, 5);
+}
+.price {
+  font-size: 1.7rem;
+  color: rgb(46, 5, 5);
+  margin-top: 1.5rem;
+}
+.product-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.btn {
+  font-size: 1.3rem;
+  color: white;
+  background-color: rgb(101, 12, 12);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  animation: scale 1.2s ease-in-out infinite alternate;
+}
+.btn:hover {
+  color: rgb(46, 5, 5);
+  outline: 2px solid rgb(46, 5, 5);
+  background-color: transparent;
+  animation-play-state: paused;
+}
+@keyframes scale {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+@keyframes rotate {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(45deg);
+  }
+}
